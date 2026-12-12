@@ -1,0 +1,36 @@
+@import "tailwindcss";
+
+@layer base {
+  html,
+  body,
+  #root {
+    width: 100%;
+    height: 100%;
+    margin: 0;
+    padding: 0;
+    overflow: hidden;
+    font-family: 'Inter', system-ui, -apple-system, sans-serif;
+    background-color: #090d16;
+    color: #f8fafc;
+    touch-action: none;
+  }
+}
+
+.font-display {
+  font-family: 'Bebas Neue', 'Rajdhani', sans-serif;
+  letter-spacing: 0.04em;
+}
+
+.font-hud {
+  font-family: 'Rajdhani', 'Inter', sans-serif;
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+.hud-text-stroke {
+  paint-order: stroke fill;
+  -webkit-text-stroke: 2px rgba(8, 12, 22, 0.9);
+  text-shadow: 0 2px 6px rgba(0, 0, 0, 0.85);
+}

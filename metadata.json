@@ -1,0 +1,6 @@
+{
+  "name": "CITY OF CRIME: THE ULTIMATE LIFE",
+  "description": "Next-generation 3D open-world action, driving, heist, and criminal empire game set in a vibrant Miami & Lagos inspired metropolis.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
